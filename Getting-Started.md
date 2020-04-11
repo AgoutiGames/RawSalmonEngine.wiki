@@ -29,7 +29,7 @@ Otherwise the RawSalmonEngine submodule isn't in place and your build will fail.
 
 This generates an executable inside the build folder which you can run. You probably want to generate project files for your IDE. This is done by adding:
 
-    -G "CodeBlocks - Unix Makefiles" or
+    -G "CodeBlocks - Unix Makefiles"
 
 for example. You can look up other generators [here](https://cmake.org/cmake/help/v3.17/manual/cmake-generators.7.html#ide-build-tool-generators). By default a debug build is generated but you can force a Release build by adding 
 
