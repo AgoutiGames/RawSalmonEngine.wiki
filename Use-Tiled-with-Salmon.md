@@ -19,7 +19,7 @@ Actors are the heart of every game. They can easily be directly controlled (anim
 
 * Type: Set to the class name of the character (or to ACTOR_TEMPLATE when not using SalmonEngine wrapper)
 
-Custom Properties:
+Custom Properties (All uppercase!):
 
 * ACTOR_NAME: The name of the actor template. It's used to create additional actors from this template during runtime.
 * ANIMATION_TYPE: Set to NONE if actor has no animation and exactly this tile should be displayed
@@ -28,4 +28,4 @@ Custom Properties:
 All differently named custom properties are stored and set inside the actor and can be retrieved inside each init() function. 
 
 ### Add an actor instance to the map
-You have to add an object layer to the map layers inside Tiled. Do this by clicking on "Layer", "New" and "Object Layer" in the upmost bar. Then give the layer a unique name. When this new layer is highlighted click on "Insert Tile" in the tool bar (or press T). Then click on the tile you set up before inside the tileset view. When the correct tile is highlighted click somewhere into the map to place your actor. You can drag around your newly added actor by selecting "Select Objects" in the tool bar (or press S). 
+You have to add an object layer to the map layers inside Tiled. Do this by clicking on "Layer", "New" and "Object Layer" in the upmost bar. Then give the layer a unique name. When this new layer is highlighted click on "Insert Tile" in the tool bar (or press T). Then click on the tile you set up before inside the tileset view. When the correct tile is highlighted click somewhere into the map to place your actor. You can drag around your newly added actor by selecting "Select Objects" in the tool bar (or press S). Don't forget to add a unique name to the "Name" Property on the left of the just added actor instance.
